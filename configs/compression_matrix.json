@@ -1,0 +1,13 @@
+{
+  "description": "Initial compression matrix for exported Gaussian splat assets.",
+  "input_pattern": "exports/**/*.ply",
+  "baseline": {"name": "raw_ply", "operation": "none"},
+  "variants": [
+    {"name": "opacity_prune_0_005", "operation": "opacity_prune", "min_opacity": 0.005},
+    {"name": "opacity_prune_0_010", "operation": "opacity_prune", "min_opacity": 0.010},
+    {"name": "opacity_prune_0_025", "operation": "opacity_prune", "min_opacity": 0.025},
+    {"name": "quantize_light", "operation": "quantize", "position_bits": 16, "color_bits": 8, "opacity_bits": 8, "scale_bits": 16, "rotation_bits": 16},
+    {"name": "quantize_aggressive", "operation": "quantize", "position_bits": 12, "color_bits": 6, "opacity_bits": 6, "scale_bits": 12, "rotation_bits": 12}
+  ],
+  "metrics": ["file_bytes", "vertex_count", "bytes_per_gaussian", "psnr_delta", "ssim_delta", "lpips_delta", "load_ms", "fps"]
+}
