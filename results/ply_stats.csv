@@ -1,0 +1,13 @@
+path,format,file_bytes,header_bytes,payload_bytes,vertex_count,face_count,bytes_per_vertex
+exports\open_close_scanparayzo_ncc_0_90\open_close_scanparayzo_ncc_0_90.ply,binary_little_endian,13862,469,13393,227,0,59.0
+exports\open_close_scanparayzo_ncc_0_95\open_close_scanparayzo_ncc_0_95.ply,binary_little_endian,15101,469,14632,248,0,59.0
+exports\open_close_scanparayzo_ncc_0_99\open_close_scanparayzo_ncc_0_99.ply,binary_little_endian,9142,469,8673,147,0,59.0
+exports\open_mid_baios_statue_keep_all\open_mid_baios_statue_keep_all.ply,binary_little_endian,12741,469,12272,208,0,59.0
+exports\open_mid_baios_statue_ncc_0_75\open_mid_baios_statue_ncc_0_75.ply,binary_little_endian,8434,469,7965,135,0,59.0
+exports\open_mid_baios_statue_ncc_0_90\open_mid_baios_statue_ncc_0_90.ply,binary_little_endian,764934,471,764463,12957,0,59.0
+exports\open_mid_baios_statue_ncc_0_95\open_mid_baios_statue_ncc_0_95.ply,binary_little_endian,933556,471,933085,15815,0,59.0
+exports\open_mid_baios_statue_ncc_0_99\open_mid_baios_statue_ncc_0_99.ply,binary_little_endian,59942,470,59472,1008,0,59.0
+exports\open_wide_gimbal_fence_ncc_0_75\open_wide_gimbal_fence_ncc_0_75.ply,binary_little_endian,55752,469,55283,937,0,59.0
+exports\open_wide_gimbal_fence_ncc_0_90\open_wide_gimbal_fence_ncc_0_90.ply,binary_little_endian,150861,470,150391,2549,0,59.0
+exports\open_wide_gimbal_fence_ncc_0_95\open_wide_gimbal_fence_ncc_0_95.ply,binary_little_endian,80061,470,79591,1349,0,59.0
+exports\open_wide_gimbal_fence_ncc_0_99\open_wide_gimbal_fence_ncc_0_99.ply,binary_little_endian,169564,470,169094,2866,0,59.0
